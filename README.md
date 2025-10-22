@@ -8,7 +8,7 @@
 
 ## 🌐 Live Demo
 
-สามารถทดลองใช้งานแอปได้ที่: **[https://moviewh.netlify.app/](https://moviewh.netlify.app/)**
+สามารถทดลองใช้งานแอปได้ที่: **[Demo](https://moviewh.netlify.app/)**
 
 ---
 
