@@ -6,6 +6,12 @@
 
 ---
 
+## 🌐 Live Demo
+
+สามารถทดลองใช้งานแอปได้ที่: **[https://moviewh.netlify.app/](https://moviewh.netlify.app/)**
+
+---
+
 ## 🚀 ฟีเจอร์หลัก (Features)
 
 ✔️ **1. เพิ่มรายชื่อหนัง (Add Movie)**
